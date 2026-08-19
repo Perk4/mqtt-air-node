@@ -1,0 +1,30 @@
+mqtt:
+  sensor:
+    - name: Air node PM2.5
+      unique_id: air_node_pm25
+      state_topic: home/air/node1
+      device_class: pm25
+      state_class: measurement
+      unit_of_measurement: µg/m³
+      value_template: "{{ value_json.pm25 }}"
+    - name: Air node CO2
+      unique_id: air_node_co2
+      state_topic: home/air/node1
+      device_class: carbon_dioxide
+      state_class: measurement
+      unit_of_measurement: ppm
+      value_template: "{{ value_json.co2 }}"
+    - name: Air node temperature
+      unique_id: air_node_temperature
+      state_topic: home/air/node1
+      device_class: temperature
+      state_class: measurement
+      unit_of_measurement: °C
+      value_template: "{{ value_json.temperature }}"
+    - name: Air node humidity
+      unique_id: air_node_humidity
+      state_topic: home/air/node1
+      device_class: humidity
+      state_class: measurement
+      unit_of_measurement: "%"
+      value_template: "{{ value_json.humidity }}"
